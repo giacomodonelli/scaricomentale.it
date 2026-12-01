@@ -586,7 +586,7 @@ p { margin: 0; }
 <script>
 // "Scarica l'app": su iPhone l'App Store, su Android Google Play, se ci sono già; altrimenti, e dal computer, l'avviso.
 (function () {
-  var negozi = {"ios":{"attivo":false,"url":"https://apps.apple.com/it/app/scarico-mentale/id6820186600"},"android":{"attivo":false,"url":"https://play.google.com/store/apps/details?id=app.scaricomentale.mobile"}};
+  var negozi = {"ios":{"attivo":true,"url":"https://apps.apple.com/it/app/scarico-mentale/id6820186600"},"android":{"attivo":false,"url":"https://play.google.com/store/apps/details?id=app.scaricomentale.mobile"}};
   var ua = navigator.userAgent;
   var dove = /Android/i.test(ua) ? "android" : (/iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)) ? "ios" : "computer";
   var finestra = document.getElementById("scarica");
